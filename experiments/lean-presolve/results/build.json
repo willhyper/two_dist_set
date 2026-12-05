@@ -1,0 +1,33 @@
+{
+  "stages": [
+    {
+      "stage": "lake_update",
+      "returncode": 0,
+      "wall_sec": 52.526126792,
+      "cpu_sec": 65.982067
+    },
+    {
+      "stage": "mathlib_cache",
+      "returncode": 0,
+      "wall_sec": 24.002690124999997,
+      "cpu_sec": 27.101512
+    },
+    {
+      "stage": "lake_build",
+      "returncode": 0,
+      "wall_sec": 390.8115285,
+      "cpu_sec": 668.122956
+    }
+  ],
+  "proof": "SRG.reject_sound",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sorryAx": false,
+  "binary_checks": {
+    "21 10 4 5": "infeasible",
+    "13 6 2 3": "search"
+  }
+}

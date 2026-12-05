@@ -1,0 +1,46 @@
+[
+  {
+    "quest": [
+      21,
+      10,
+      4,
+      5
+    ],
+    "mode": "baseline",
+    "returncode": 0,
+    "stdout": "Found 0 graph(s) for (21, 10, 4, 5)"
+  },
+  {
+    "quest": [
+      21,
+      10,
+      4,
+      5
+    ],
+    "mode": "lean",
+    "returncode": 0,
+    "stdout": "Found 0 graph(s) for (21, 10, 4, 5)"
+  },
+  {
+    "quest": [
+      13,
+      6,
+      2,
+      3
+    ],
+    "mode": "baseline",
+    "returncode": 0,
+    "stdout": "Found 1 graph(s) for (13, 6, 2, 3)"
+  },
+  {
+    "quest": [
+      13,
+      6,
+      2,
+      3
+    ],
+    "mode": "lean",
+    "returncode": 0,
+    "stdout": "Found 1 graph(s) for (13, 6, 2, 3)"
+  }
+]

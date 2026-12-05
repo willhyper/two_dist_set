@@ -1,0 +1,569 @@
+{
+  "schema_version": 1,
+  "python": "3.9.6",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "solver_commit": "183610845eb3b85172304e39820cf2114d232eff",
+  "repeats": 5,
+  "single_thread_blas": true,
+  "canonical_backend": "python",
+  "notes": [
+    "Fresh Python worker per trial; timing starts after module imports.",
+    "Solve CPU includes the Lean child process; validation is outside solve timing.",
+    "Process wall includes interpreter startup, imports, instrumentation and validation.",
+    "The existing 14-worker SRG(36,14,4,6) quest remained active; wall times are load-sensitive."
+  ],
+  "files_sha256": {
+    "README.md": "c42383b334adb81dc704b8fa5488df73ce1f200fcf15b67628e9be9ec90619e8",
+    "SRGConference.lean": "caeccf1bae5896a05fe5a267adef810fdcdc7111908a823ebf0aa90f47c69575",
+    "SRGMain.lean": "89d11782e493f465dba01f76acd83cdaaa5a771047d40ae86bf506cd96f486d1",
+    "SRGPresolve.lean": "18a70dfdf0b53b17fdf15765f67671799158968d0dd405de11ce4fdb8298a4ff",
+    "lakefile.lean": "3a32f11958d672913d429a58431f65295ad095e1ac720bbaedbadc164fa4b7a3",
+    "lake-manifest.json": "d6cf153390296762bce42f324f5a4e787415874aaacc88294602f8db6abf3289",
+    "lean-toolchain": "d55ca0039a5479db5b38919d005b2c427b89b3be4f0184a20f2f4eae931f5bdb",
+    "lean_srg_pilot.py": "b454684b27642cb49df6bc8c04572ed6fc0409a48e18b1e0d8475b5da1f02b43"
+  },
+  "summary": [
+    {
+      "quest": [
+        21,
+        10,
+        4,
+        5
+      ],
+      "mode": "baseline",
+      "trials": 5,
+      "exact": true,
+      "solutions": 0,
+      "counts": {
+        "seed_calls": 1,
+        "advance_calls": 221,
+        "spectral_feasible_calls": 567
+      },
+      "median_solve_cpu_sec": 1.695175,
+      "median_solve_wall_sec": 1.9008775420000001,
+      "median_process_wall_sec": 2.0383362920000003
+    },
+    {
+      "quest": [
+        21,
+        10,
+        4,
+        5
+      ],
+      "mode": "lean",
+      "trials": 5,
+      "exact": true,
+      "solutions": 0,
+      "counts": {
+        "seed_calls": 0,
+        "advance_calls": 0,
+        "spectral_feasible_calls": 0
+      },
+      "median_solve_cpu_sec": 0.05652199999999999,
+      "median_solve_wall_sec": 0.06406866700000002,
+      "median_process_wall_sec": 0.2281515830000007
+    },
+    {
+      "quest": [
+        13,
+        6,
+        2,
+        3
+      ],
+      "mode": "baseline",
+      "trials": 5,
+      "exact": true,
+      "solutions": 1,
+      "counts": {
+        "seed_calls": 1,
+        "advance_calls": 12,
+        "spectral_feasible_calls": 13
+      },
+      "median_solve_cpu_sec": 0.00967499999999999,
+      "median_solve_wall_sec": 0.009678791000000006,
+      "median_process_wall_sec": 0.12127183399999986
+    },
+    {
+      "quest": [
+        13,
+        6,
+        2,
+        3
+      ],
+      "mode": "lean",
+      "trials": 5,
+      "exact": true,
+      "solutions": 1,
+      "counts": {
+        "seed_calls": 1,
+        "advance_calls": 12,
+        "spectral_feasible_calls": 13
+      },
+      "median_solve_cpu_sec": 0.06140599999999999,
+      "median_solve_wall_sec": 0.066545333,
+      "median_process_wall_sec": 0.22143866700000103
+    }
+  ],
+  "trials": [
+    {
+      "quest": [
+        21,
+        10,
+        4,
+        5
+      ],
+      "mode": "baseline",
+      "solutions": 0,
+      "exact": true,
+      "canonical_solutions": [],
+      "counts": {
+        "seed_calls": 1,
+        "advance_calls": 221,
+        "spectral_feasible_calls": 567
+      },
+      "solve_cpu_sec": 1.795623,
+      "solve_wall_sec": 2.0389405419999997,
+      "canonical_backend": "python",
+      "trial": 1,
+      "process_wall_sec": 2.1592775
+    },
+    {
+      "quest": [
+        21,
+        10,
+        4,
+        5
+      ],
+      "mode": "lean",
+      "solutions": 0,
+      "exact": true,
+      "canonical_solutions": [],
+      "counts": {
+        "seed_calls": 0,
+        "advance_calls": 0,
+        "spectral_feasible_calls": 0
+      },
+      "solve_cpu_sec": 0.077972,
+      "solve_wall_sec": 1.567813166,
+      "canonical_backend": "python",
+      "trial": 1,
+      "process_wall_sec": 1.7330709999999998
+    },
+    {
+      "quest": [
+        21,
+        10,
+        4,
+        5
+      ],
+      "mode": "lean",
+      "solutions": 0,
+      "exact": true,
+      "canonical_solutions": [],
+      "counts": {
+        "seed_calls": 0,
+        "advance_calls": 0,
+        "spectral_feasible_calls": 0
+      },
+      "solve_cpu_sec": 0.05652199999999999,
+      "solve_wall_sec": 0.06406866700000002,
+      "canonical_backend": "python",
+      "trial": 2,
+      "process_wall_sec": 0.23408104199999968
+    },
+    {
+      "quest": [
+        21,
+        10,
+        4,
+        5
+      ],
+      "mode": "baseline",
+      "solutions": 0,
+      "exact": true,
+      "canonical_solutions": [],
+      "counts": {
+        "seed_calls": 1,
+        "advance_calls": 221,
+        "spectral_feasible_calls": 567
+      },
+      "solve_cpu_sec": 1.7510189999999999,
+      "solve_wall_sec": 1.996266333,
+      "canonical_backend": "python",
+      "trial": 2,
+      "process_wall_sec": 2.14915125
+    },
+    {
+      "quest": [
+        21,
+        10,
+        4,
+        5
+      ],
+      "mode": "baseline",
+      "solutions": 0,
+      "exact": true,
+      "canonical_solutions": [],
+      "counts": {
+        "seed_calls": 1,
+        "advance_calls": 221,
+        "spectral_feasible_calls": 567
+      },
+      "solve_cpu_sec": 1.5848369999999998,
+      "solve_wall_sec": 1.7470387920000001,
+      "canonical_backend": "python",
+      "trial": 3,
+      "process_wall_sec": 1.8631800419999989
+    },
+    {
+      "quest": [
+        21,
+        10,
+        4,
+        5
+      ],
+      "mode": "lean",
+      "solutions": 0,
+      "exact": true,
+      "canonical_solutions": [],
+      "counts": {
+        "seed_calls": 0,
+        "advance_calls": 0,
+        "spectral_feasible_calls": 0
+      },
+      "solve_cpu_sec": 0.05628399999999997,
+      "solve_wall_sec": 0.062712833,
+      "canonical_backend": "python",
+      "trial": 3,
+      "process_wall_sec": 0.2281515830000007
+    },
+    {
+      "quest": [
+        21,
+        10,
+        4,
+        5
+      ],
+      "mode": "lean",
+      "solutions": 0,
+      "exact": true,
+      "canonical_solutions": [],
+      "counts": {
+        "seed_calls": 0,
+        "advance_calls": 0,
+        "spectral_feasible_calls": 0
+      },
+      "solve_cpu_sec": 0.03693599999999998,
+      "solve_wall_sec": 0.04251504199999999,
+      "canonical_backend": "python",
+      "trial": 4,
+      "process_wall_sec": 0.1615705829999996
+    },
+    {
+      "quest": [
+        21,
+        10,
+        4,
+        5
+      ],
+      "mode": "baseline",
+      "solutions": 0,
+      "exact": true,
+      "canonical_solutions": [],
+      "counts": {
+        "seed_calls": 1,
+        "advance_calls": 221,
+        "spectral_feasible_calls": 567
+      },
+      "solve_cpu_sec": 1.695175,
+      "solve_wall_sec": 1.9008775420000001,
+      "canonical_backend": "python",
+      "trial": 4,
+      "process_wall_sec": 2.0383362920000003
+    },
+    {
+      "quest": [
+        21,
+        10,
+        4,
+        5
+      ],
+      "mode": "baseline",
+      "solutions": 0,
+      "exact": true,
+      "canonical_solutions": [],
+      "counts": {
+        "seed_calls": 1,
+        "advance_calls": 221,
+        "spectral_feasible_calls": 567
+      },
+      "solve_cpu_sec": 1.6698279999999999,
+      "solve_wall_sec": 1.868488542,
+      "canonical_backend": "python",
+      "trial": 5,
+      "process_wall_sec": 2.0219149169999984
+    },
+    {
+      "quest": [
+        21,
+        10,
+        4,
+        5
+      ],
+      "mode": "lean",
+      "solutions": 0,
+      "exact": true,
+      "canonical_solutions": [],
+      "counts": {
+        "seed_calls": 0,
+        "advance_calls": 0,
+        "spectral_feasible_calls": 0
+      },
+      "solve_cpu_sec": 0.060121999999999995,
+      "solve_wall_sec": 0.064452958,
+      "canonical_backend": "python",
+      "trial": 5,
+      "process_wall_sec": 0.2127919580000004
+    },
+    {
+      "quest": [
+        13,
+        6,
+        2,
+        3
+      ],
+      "mode": "baseline",
+      "solutions": 1,
+      "exact": true,
+      "canonical_solutions": [
+        "00010101010101000000000000010001010000000101010000000101000001000000010001010001010000000100010000010001010001000000010100000001010100000100000100000101010001000000010100000101000001000100010100000000010001010001010000000100000101000100010000000101010100000100000001010001000001000001010000010001010001000101000000000001010001010100010000"
+      ],
+      "counts": {
+        "seed_calls": 1,
+        "advance_calls": 12,
+        "spectral_feasible_calls": 13
+      },
+      "solve_cpu_sec": 0.00967499999999999,
+      "solve_wall_sec": 0.009678791000000006,
+      "canonical_backend": "python",
+      "trial": 1,
+      "process_wall_sec": 0.1406407079999994
+    },
+    {
+      "quest": [
+        13,
+        6,
+        2,
+        3
+      ],
+      "mode": "lean",
+      "solutions": 1,
+      "exact": true,
+      "canonical_solutions": [
+        "00010101010101000000000000010001010000000101010000000101000001000000010001010001010000000100010000010001010001000000010100000001010100000100000100000101010001000000010100000101000001000100010100000000010001010001010000000100000101000100010000000101010100000100000001010001000001000001010000010001010001000101000000000001010001010100010000"
+      ],
+      "counts": {
+        "seed_calls": 1,
+        "advance_calls": 12,
+        "spectral_feasible_calls": 13
+      },
+      "solve_cpu_sec": 0.048693,
+      "solve_wall_sec": 0.06128283300000001,
+      "canonical_backend": "python",
+      "trial": 1,
+      "process_wall_sec": 0.20132112499999977
+    },
+    {
+      "quest": [
+        13,
+        6,
+        2,
+        3
+      ],
+      "mode": "lean",
+      "solutions": 1,
+      "exact": true,
+      "canonical_solutions": [
+        "00010101010101000000000000010001010000000101010000000101000001000000010001010001010000000100010000010001010001000000010100000001010100000100000100000101010001000000010100000101000001000100010100000000010001010001010000000100000101000100010000000101010100000100000001010001000001000001010000010001010001000101000000000001010001010100010000"
+      ],
+      "counts": {
+        "seed_calls": 1,
+        "advance_calls": 12,
+        "spectral_feasible_calls": 13
+      },
+      "solve_cpu_sec": 0.05922999999999998,
+      "solve_wall_sec": 0.065356416,
+      "canonical_backend": "python",
+      "trial": 2,
+      "process_wall_sec": 0.22143866700000103
+    },
+    {
+      "quest": [
+        13,
+        6,
+        2,
+        3
+      ],
+      "mode": "baseline",
+      "solutions": 1,
+      "exact": true,
+      "canonical_solutions": [
+        "00010101010101000000000000010001010000000101010000000101000001000000010001010001010000000100010000010001010001000000010100000001010100000100000100000101010001000000010100000101000001000100010100000000010001010001010000000100000101000100010000000101010100000100000001010001000001000001010000010001010001000101000000000001010001010100010000"
+      ],
+      "counts": {
+        "seed_calls": 1,
+        "advance_calls": 12,
+        "spectral_feasible_calls": 13
+      },
+      "solve_cpu_sec": 0.009659000000000001,
+      "solve_wall_sec": 0.009663833999999996,
+      "canonical_backend": "python",
+      "trial": 2,
+      "process_wall_sec": 0.11713483299999972
+    },
+    {
+      "quest": [
+        13,
+        6,
+        2,
+        3
+      ],
+      "mode": "baseline",
+      "solutions": 1,
+      "exact": true,
+      "canonical_solutions": [
+        "00010101010101000000000000010001010000000101010000000101000001000000010001010001010000000100010000010001010001000000010100000001010100000100000100000101010001000000010100000101000001000100010100000000010001010001010000000100000101000100010000000101010100000100000001010001000001000001010000010001010001000101000000000001010001010100010000"
+      ],
+      "counts": {
+        "seed_calls": 1,
+        "advance_calls": 12,
+        "spectral_feasible_calls": 13
+      },
+      "solve_cpu_sec": 0.010039000000000006,
+      "solve_wall_sec": 0.010043207999999998,
+      "canonical_backend": "python",
+      "trial": 3,
+      "process_wall_sec": 0.11044791600000003
+    },
+    {
+      "quest": [
+        13,
+        6,
+        2,
+        3
+      ],
+      "mode": "lean",
+      "solutions": 1,
+      "exact": true,
+      "canonical_solutions": [
+        "00010101010101000000000000010001010000000101010000000101000001000000010001010001010000000100010000010001010001000000010100000001010100000100000100000101010001000000010100000101000001000100010100000000010001010001010000000100000101000100010000000101010100000100000001010001000001000001010000010001010001000101000000000001010001010100010000"
+      ],
+      "counts": {
+        "seed_calls": 1,
+        "advance_calls": 12,
+        "spectral_feasible_calls": 13
+      },
+      "solve_cpu_sec": 0.08144499999999999,
+      "solve_wall_sec": 0.08814325,
+      "canonical_backend": "python",
+      "trial": 3,
+      "process_wall_sec": 0.2610868340000003
+    },
+    {
+      "quest": [
+        13,
+        6,
+        2,
+        3
+      ],
+      "mode": "lean",
+      "solutions": 1,
+      "exact": true,
+      "canonical_solutions": [
+        "00010101010101000000000000010001010000000101010000000101000001000000010001010001010000000100010000010001010001000000010100000001010100000100000100000101010001000000010100000101000001000100010100000000010001010001010000000100000101000100010000000101010100000100000001010001000001000001010000010001010001000101000000000001010001010100010000"
+      ],
+      "counts": {
+        "seed_calls": 1,
+        "advance_calls": 12,
+        "spectral_feasible_calls": 13
+      },
+      "solve_cpu_sec": 0.07579099999999997,
+      "solve_wall_sec": 0.08107320899999998,
+      "canonical_backend": "python",
+      "trial": 4,
+      "process_wall_sec": 0.24455858399999997
+    },
+    {
+      "quest": [
+        13,
+        6,
+        2,
+        3
+      ],
+      "mode": "baseline",
+      "solutions": 1,
+      "exact": true,
+      "canonical_solutions": [
+        "00010101010101000000000000010001010000000101010000000101000001000000010001010001010000000100010000010001010001000000010100000001010100000100000100000101010001000000010100000101000001000100010100000000010001010001010000000100000101000100010000000101010100000100000001010001000001000001010000010001010001000101000000000001010001010100010000"
+      ],
+      "counts": {
+        "seed_calls": 1,
+        "advance_calls": 12,
+        "spectral_feasible_calls": 13
+      },
+      "solve_cpu_sec": 0.018630000000000008,
+      "solve_wall_sec": 0.018673916999999998,
+      "canonical_backend": "python",
+      "trial": 4,
+      "process_wall_sec": 0.1781698340000002
+    },
+    {
+      "quest": [
+        13,
+        6,
+        2,
+        3
+      ],
+      "mode": "baseline",
+      "solutions": 1,
+      "exact": true,
+      "canonical_solutions": [
+        "00010101010101000000000000010001010000000101010000000101000001000000010001010001010000000100010000010001010001000000010100000001010100000100000100000101010001000000010100000101000001000100010100000000010001010001010000000100000101000100010000000101010100000100000001010001000001000001010000010001010001000101000000000001010001010100010000"
+      ],
+      "counts": {
+        "seed_calls": 1,
+        "advance_calls": 12,
+        "spectral_feasible_calls": 13
+      },
+      "solve_cpu_sec": 0.009524000000000005,
+      "solve_wall_sec": 0.009528624999999999,
+      "canonical_backend": "python",
+      "trial": 5,
+      "process_wall_sec": 0.12127183399999986
+    },
+    {
+      "quest": [
+        13,
+        6,
+        2,
+        3
+      ],
+      "mode": "lean",
+      "solutions": 1,
+      "exact": true,
+      "canonical_solutions": [
+        "00010101010101000000000000010001010000000101010000000101000001000000010001010001010000000100010000010001010001000000010100000001010100000100000100000101010001000000010100000101000001000100010100000000010001010001010000000100000101000100010000000101010100000100000001010001000001000001010000010001010001000101000000000001010001010100010000"
+      ],
+      "counts": {
+        "seed_calls": 1,
+        "advance_calls": 12,
+        "spectral_feasible_calls": 13
+      },
+      "solve_cpu_sec": 0.06140599999999999,
+      "solve_wall_sec": 0.066545333,
+      "canonical_backend": "python",
+      "trial": 5,
+      "process_wall_sec": 0.17166462500000002
+    }
+  ]
+}
