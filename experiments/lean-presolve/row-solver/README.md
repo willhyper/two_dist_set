@@ -1,6 +1,6 @@
 # Generic Lean row solver — measured on SRG(36,14,4,6)
 
-**This backend helps the target problem's measured row-expansion workload. It is generic, not a conference-graph rule and not a theorem tailored to (36,14,4,6).** The previous ineffective restart is stopped, its daily reporter is disabled, and its six complete matrices were saved. No full quest was restarted with this backend.
+**This backend helps the target problem's measured row-expansion workload. It is generic, not a conference-graph rule and not a theorem tailored to (36,14,4,6).** The previous ineffective restart is stopped, its daily reporter is disabled, and its six complete matrices were saved. The user subsequently authorized a [full restart using this backend](ACTIVE_ATTEMPT.md), with hourly measurements and daily reports.
 
 ## What is implemented
 

@@ -6,7 +6,7 @@
     "cpu_cores": 14,
     "memory_bytes": 68719476736
   },
-  "python": "3.15.2",
+  "python": "3.9.6",
   "lean": "4.27.0",
   "canonical_backend": "python",
   "blas_threads": 1,
@@ -28,5 +28,7 @@
     "lean-toolchain": "d55ca0039a5479db5b38919d005b2c427b89b3be4f0184a20f2f4eae931f5bdb"
   },
   "binary_sha256": "7ed71cba4cc70f1ce68be5be77b0aa43437ae516267d58ee6648748212170323",
-  "durable_launcher_sha256": "5ffe19b0f1f66d10649a6cd8bd8271bca081f90ee0968b1c7b4627963cf9e67d"
+  "durable_launcher_sha256": "5ffe19b0f1f66d10649a6cd8bd8271bca081f90ee0968b1c7b4627963cf9e67d",
+  "metadata_writer_python": "3.15.2",
+  "measurement_python_executable": "srg_parallel virtual environment"
 }

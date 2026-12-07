@@ -1,0 +1,29 @@
+{
+  "run_name": "problem_36_14_4_6_lean_rows_20261207_070336",
+  "started_at": "2026-12-07T07:03:37.799987-08:00",
+  "solver_pid_at_launch": 69841,
+  "source_base_commit": "69eada49398abe7cd58e3b87e12a52475b7d1e67",
+  "row_backend": "lean",
+  "canonical_backend": "python",
+  "workers": 14,
+  "measurement_interval_sec": 3600,
+  "report_interval_sec": 86400,
+  "fresh_seed": true,
+  "time_limit_sec": null,
+  "solution_limit": null,
+  "expected_graphs": 180,
+  "baseline_comparison_hours": 960,
+  "baseline_90_reported_sec": 1159003,
+  "runtime_hashes": {
+    "run_observed_quest.py": "5ffe19b0f1f66d10649a6cd8bd8271bca081f90ee0968b1c7b4627963cf9e67d",
+    "compare_observed_runs.py": "6d69fa49fad2238631e40db287a452a60cae835684c61fea729ca51f0b120812",
+    "quest_monitor.py": "d5c55d9a3c9f9a5513f7075a93e14c3a45567570ed1200f9868f921a6e3c5f36",
+    "quest_report.py": "f9a6985b9f03bf0f4fb1bfcafd144cae80687a86158fe1f27d47a64f4c30c00a",
+    "srg_presolve": "68e15c3649144ef9559e7449e21cf6f962518b046eeb24fe1b212b7fa5ad8118",
+    "row-solver/lean_rows.py": "f8714023ea9ad4f11b598868bd7d615fad0148a25b4777fb57788fc19dfe6301",
+    "row-solver/srg_rows": "7ed71cba4cc70f1ce68be5be77b0aa43437ae516267d58ee6648748212170323"
+  },
+  "source_snapshot_frozen": true,
+  "initial_state": "running",
+  "note": "Launch record, not a live status file. Same-hour snapshots and time-to-count milestones are compared against the original run; the earlier 90 matrices were not all exported."
+}
