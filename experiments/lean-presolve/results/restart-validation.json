@@ -1,0 +1,19 @@
+{
+  "negative_21_10_4_5": {
+    "decision": "infeasible",
+    "harvested": 0
+  },
+  "positive_13_6_2_3": {
+    "decision": "search",
+    "workers": 2,
+    "harvested": 1,
+    "full_canonical_matrix_matches_database": true
+  },
+  "matrix_checks_active_under_python_O": true,
+  "graceful_sigterm": {
+    "workers": 2,
+    "returncode": 0,
+    "state": "stopped by user; incomplete",
+    "exhausted": false
+  }
+}
