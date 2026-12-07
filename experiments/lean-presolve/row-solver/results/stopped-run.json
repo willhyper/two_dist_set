@@ -1,0 +1,10 @@
+{
+  "state": "stopped by user; incomplete",
+  "exhausted": false,
+  "harvested": 6,
+  "elapsed_sec": 567.934173822403,
+  "canonical_backend": "python",
+  "run_name": "problem_36_14_4_6_lean_20261207_062035",
+  "daily_reporting_disabled": true,
+  "durable_matrix_count": 6
+}

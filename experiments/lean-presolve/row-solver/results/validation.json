@@ -1,0 +1,234 @@
+{
+  "random_systems": 1000,
+  "random_seed": 7301,
+  "quests": [
+    {
+      "quest": [
+        4,
+        2,
+        0,
+        2
+      ],
+      "modes": [
+        {
+          "mode": "python",
+          "solutions": 1,
+          "exact": true,
+          "wall_sec": 0.0008833339999999856
+        },
+        {
+          "mode": "lean",
+          "solutions": 1,
+          "exact": true,
+          "wall_sec": 0.024791167000000003
+        }
+      ]
+    },
+    {
+      "quest": [
+        5,
+        2,
+        0,
+        1
+      ],
+      "modes": [
+        {
+          "mode": "python",
+          "solutions": 1,
+          "exact": true,
+          "wall_sec": 0.001021374999999991
+        },
+        {
+          "mode": "lean",
+          "solutions": 1,
+          "exact": true,
+          "wall_sec": 0.024729792
+        }
+      ]
+    },
+    {
+      "quest": [
+        9,
+        4,
+        1,
+        2
+      ],
+      "modes": [
+        {
+          "mode": "python",
+          "solutions": 1,
+          "exact": true,
+          "wall_sec": 0.003419667000000015
+        },
+        {
+          "mode": "lean",
+          "solutions": 1,
+          "exact": true,
+          "wall_sec": 0.027155167000000008
+        }
+      ]
+    },
+    {
+      "quest": [
+        10,
+        6,
+        3,
+        4
+      ],
+      "modes": [
+        {
+          "mode": "python",
+          "solutions": 1,
+          "exact": true,
+          "wall_sec": 0.00636275
+        },
+        {
+          "mode": "lean",
+          "solutions": 1,
+          "exact": true,
+          "wall_sec": 0.029182458000000022
+        }
+      ]
+    },
+    {
+      "quest": [
+        13,
+        6,
+        2,
+        3
+      ],
+      "modes": [
+        {
+          "mode": "python",
+          "solutions": 1,
+          "exact": true,
+          "wall_sec": 0.007752041999999959
+        },
+        {
+          "mode": "lean",
+          "solutions": 1,
+          "exact": true,
+          "wall_sec": 0.02972087499999998
+        }
+      ]
+    },
+    {
+      "quest": [
+        16,
+        6,
+        2,
+        2
+      ],
+      "modes": [
+        {
+          "mode": "python",
+          "solutions": 2,
+          "exact": true,
+          "wall_sec": 0.02046529199999997
+        },
+        {
+          "mode": "lean",
+          "solutions": 2,
+          "exact": true,
+          "wall_sec": 0.042157
+        }
+      ]
+    },
+    {
+      "quest": [
+        16,
+        10,
+        6,
+        6
+      ],
+      "modes": [
+        {
+          "mode": "python",
+          "solutions": 1,
+          "exact": true,
+          "wall_sec": 0.04940441600000001
+        },
+        {
+          "mode": "lean",
+          "solutions": 1,
+          "exact": true,
+          "wall_sec": 0.048970083
+        }
+      ]
+    },
+    {
+      "quest": [
+        21,
+        10,
+        4,
+        5
+      ],
+      "modes": [
+        {
+          "mode": "python",
+          "solutions": 0,
+          "exact": true,
+          "wall_sec": 0.7916489579999999
+        },
+        {
+          "mode": "lean",
+          "solutions": 0,
+          "exact": true,
+          "wall_sec": 0.38977862499999993
+        }
+      ]
+    },
+    {
+      "quest": [
+        28,
+        9,
+        0,
+        4
+      ],
+      "modes": [
+        {
+          "mode": "python",
+          "solutions": 0,
+          "exact": true,
+          "wall_sec": 0.01800670900000001
+        },
+        {
+          "mode": "lean",
+          "solutions": 0,
+          "exact": true,
+          "wall_sec": 0.03388891599999999
+        }
+      ]
+    },
+    {
+      "quest": [
+        50,
+        21,
+        4,
+        12
+      ],
+      "modes": [
+        {
+          "mode": "python",
+          "solutions": 0,
+          "exact": true,
+          "wall_sec": 0.0003599169999999319
+        },
+        {
+          "mode": "lean",
+          "solutions": 0,
+          "exact": true,
+          "wall_sec": 0.02383808300000001
+        }
+      ]
+    }
+  ],
+  "target_prefixes": 204,
+  "protocol_errors_raise_instead_of_pruning": true,
+  "parallel_spawn_control": {
+    "workers": 2,
+    "solutions": 1,
+    "exact": true,
+    "reported_worker_cpu_including_lean_sec": 0.029449999999999997
+  }
+}

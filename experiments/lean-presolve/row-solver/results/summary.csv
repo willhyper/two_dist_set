@@ -1,0 +1,3 @@
+measurement,inputs,trials_per_mode,python_cpu_sec,lean_cpu_sec,cpu_speedup
+row_extension,1000,1,85.575137,21.089737,4.0576673383835935
+extension_spectral_canonical,99,3,8.466032,2.428515,3.4860941768941105

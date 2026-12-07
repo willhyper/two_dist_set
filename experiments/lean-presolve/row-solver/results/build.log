@@ -1,0 +1,5 @@
+ℹ [2/8] Replayed RowBounds
+info: RowBounds.lean:45:0: 'SRGRow.reject_capacity' depends on axioms: [propext, Quot.sound]
+info: RowBounds.lean:46:0: 'SRGRow.force_capacity' depends on axioms: [propext, Quot.sound]
+info: RowBounds.lean:47:0: 'SRGRow.contained_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8 jobs).

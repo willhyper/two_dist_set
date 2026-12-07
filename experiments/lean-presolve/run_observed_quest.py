@@ -26,6 +26,8 @@ def main():
     parser.add_argument('--workers', type=int, default=14)
     parser.add_argument('--run-dir', type=Path, required=True)
     parser.add_argument('--presolver', type=Path, required=True)
+    parser.add_argument('--row-backend', choices=['python','lean'], default='python')
+    parser.add_argument('--row-server', type=Path)
     args = parser.parse_args()
     run = args.run_dir.resolve()
     run.mkdir(parents=True, exist_ok=True)
@@ -52,6 +54,14 @@ def main():
     print('Lean precheck: ' + json.dumps(precheck), file=sys.stderr, flush=True)
     from srg import canon, parallel, solver
     from srg.model import PartialSRG, SRGProperties
+    row_adapter = None
+    if args.row_backend == 'lean':
+        sys.path.insert(0, str(Path(__file__).resolve().parent/'row-solver'))
+        import lean_rows
+        row_adapter = lean_rows
+        executable = args.row_server or Path(__file__).resolve().parent/'row-solver/.lake/build/bin/srg_rows'
+        os.environ['SRG_LEAN_ROWS'] = str(executable.resolve())
+        row_adapter.install()
     if not SRGProperties(*args.quest).is_srg():
         raise ValueError('Invalid SRG parameters')
     label = ','.join(map(str, args.quest))
@@ -97,9 +107,11 @@ def main():
         state = 'failed; incomplete'
         raise
     finally:
+        if row_adapter is not None:
+            row_adapter.uninstall()
         (run/'runner_exit.json').write_text(json.dumps(dict(state=state,
             exhausted=state == 'finished', harvested=count,
-            elapsed_sec=time.time()-started, canonical_backend=canon.CANON_BACKEND), indent=2)+'\n')
+            elapsed_sec=time.time()-started, canonical_backend=canon.CANON_BACKEND, row_backend=args.row_backend), indent=2)+'\n')
 
 
 if __name__ == '__main__':

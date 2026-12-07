@@ -1,0 +1,32 @@
+{
+  "solver_source_base": "1c3b2c2",
+  "hardware": {
+    "model": "Mac mini (Mac16,11)",
+    "chip": "Apple M4 Pro",
+    "cpu_cores": 14,
+    "memory_bytes": 68719476736
+  },
+  "python": "3.15.2",
+  "lean": "4.27.0",
+  "canonical_backend": "python",
+  "blas_threads": 1,
+  "background_srg_quests_stopped": true,
+  "timings_include_child_cpu_and_ipc": true,
+  "full_srg36_search_completed": false,
+  "implementation_scope": "Generic bounded nonnegative integer equations with binary coefficients; SRG next-row adapter.",
+  "proof_scope": "Kernel-checked arithmetic lemmas, not an end-to-end refinement proof of the Array search, grouping, Python adapter, or SRG enumeration.",
+  "original_attachment_files_unchanged": true,
+  "source_sha256": {
+    "RowBounds.lean": "0dd458240a7857dd33d495721ce0ae0038c5f9a69dd8de66059d9f6cb9ab65d8",
+    "RowSolver.lean": "22990d6b255be581422444f217602074e05281e61587a64175a5cf3e18172fa4",
+    "RowMain.lean": "893d4fe672f3a180668f706a2d713d27ae975b561d0360940a7d6a3f4d9817b4",
+    "lean_rows.py": "f8714023ea9ad4f11b598868bd7d615fad0148a25b4777fb57788fc19dfe6301",
+    "measure_rows.py": "d12c0d07632d7de2cfa084e51e5d2cba40f06f47fe2bac814bd9d2b871758ffc",
+    "benchmark_rows.py": "d878d2a0ed8d8dd70d327ec894aa4df32dca748ce96fccff9d7e50f87f645874",
+    "validate_rows.py": "864d0588916d1d31f5c004a1706863fbc2d359e603427f3e26b2c8aa3823dfc6",
+    "lakefile.lean": "0021f65ed79de59d182ea34776a64b1625246322a467bc6bb274ff1233625ee6",
+    "lean-toolchain": "d55ca0039a5479db5b38919d005b2c427b89b3be4f0184a20f2f4eae931f5bdb"
+  },
+  "binary_sha256": "7ed71cba4cc70f1ce68be5be77b0aa43437ae516267d58ee6648748212170323",
+  "durable_launcher_sha256": "5ffe19b0f1f66d10649a6cd8bd8271bca081f90ee0968b1c7b4627963cf9e67d"
+}

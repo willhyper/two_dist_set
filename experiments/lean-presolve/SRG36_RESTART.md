@@ -1,5 +1,7 @@
 # SRG(36,14,4,6): stopped attempt and Lean-enabled restart
 
+**Update:** The conference-only restart described below was also stopped at the user’s request after 567.93 seconds, with six matrices durably saved. Its daily reporter is disabled. A [generic Lean next-row backend](row-solver/README.md) has since been built and benchmarked; no full quest has been started with that backend.
+
 The first attempt was stopped by the user after approximately 966.84 hours because enumeration was taking too long. It reported 90 of the expected 180 graphs and did **not** exhaust the search. This is an unsuccessful attempt to complete enumeration, not a non-existence result. Existence was already established by banked matrices.
 
 ## Preserved first 960 hours

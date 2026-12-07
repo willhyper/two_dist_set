@@ -1,0 +1,11 @@
+{
+  "exact_candidate_rows": true,
+  "inputs": 1000,
+  "candidates": 6074,
+  "python_cpu_sec": 85.575137,
+  "lean_cpu_sec": 21.089737,
+  "python_wall_sec": 85.58139625000001,
+  "lean_wall_sec": 21.093545709,
+  "cpu_speedup": 4.0576673383835935,
+  "trials_per_mode": 1
+}
