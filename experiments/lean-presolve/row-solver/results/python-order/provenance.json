@@ -1,0 +1,17 @@
+{
+  "python": "3.9.6",
+  "lean": "4.27.0",
+  "canonical_backend": "python",
+  "blas_threads": 1,
+  "row_priority": "original Python dynamic minimum-bound fork, descending LIFO value order",
+  "source_base_commit": "a829ebc",
+  "source_sha256": {
+    "lean_rows.py": "43a6366c76b806c022f41092f3d78d666f58165feb1411ca21d3cb37d27acd25",
+    "measure_rows.py": "2818ddb7ebe09f517614946d3eaad933f5601e5b2f26c96090978dcb2d1775b5",
+    "validate_rows.py": "ce5cb1a53dc30ce7ed7526aba6fa85c602e0aa54257cb62f5dcd223eaffed6c2",
+    "benchmark_rows.py": "e1ccb5664152a8acdc6c64774e6f379c843c3a165b028ce74bea3b1c5d77ce42",
+    "check_python_order.py": "3872b1a621962ceeb40f338699b696e4655be88b787beb04929107eebe8bf56d"
+  },
+  "native_engine_unchanged": true,
+  "full_quest_completed": false
+}

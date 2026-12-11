@@ -66,6 +66,7 @@ def measure(path,mode,output,pipeline=False,limit=None):
     if mode=='lean':lean_rows.uninstall()
     record=dict(mode=mode,pipeline=pipeline,inputs=len(inputs),cpu_sec=cpu()-cpu_before,wall_sec=time.perf_counter()-before,
                 candidates=sum(map(len,answers)),
+                answer_order=[[child._matrix[-1].tobytes().hex() for child in group] for group in answers],
                 answers=[sorted(child._matrix[-1].tobytes().hex() for child in group) for group in answers])
     if pipeline:record['accepted']=accepted
     # Completeness is checked by comparing full row sets, not these counts.
@@ -77,7 +78,7 @@ def measure(path,mode,output,pipeline=False,limit=None):
             if np.any((row!=0)&(row!=1)) or row[len(partial._matrix)]!=0:
                 raise ValueError('bad candidate row')
     output.write_text(json.dumps(record)+'\n')
-    print(json.dumps({k:v for k,v in record.items() if k not in ('answers','accepted')}),flush=True)
+    print(json.dumps({k:v for k,v in record.items() if k not in ('answers','accepted','answer_order')}),flush=True)
 
 
 if __name__=='__main__':

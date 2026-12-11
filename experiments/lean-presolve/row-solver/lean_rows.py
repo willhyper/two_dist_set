@@ -58,6 +58,44 @@ def server():
     return _SERVER
 
 
+def _python_order(question, answers):
+    """Replay Python's branch priorities only on solution-bearing paths.
+
+    Lean has already found the complete answer set. Do not re-enumerate empty
+    branches: partition those answers using the original propagator/fork choice.
+    Reversing native output alone cannot preserve dynamic variable priorities.
+    """
+    if len(answers) <= 1:
+        return answers
+    from srg import solver, propagate
+    from srg.model import NoSolution
+    question = question.copy()
+    try:
+        propagate.run(question)
+    except NoSolution as error:
+        raise RuntimeError('Python propagation contradicts Lean answers') from error
+    if not question.answer.unknown:
+        raise RuntimeError('Multiple Lean answers for a fully determined Python question')
+    position = int(np.argmin(question.bounds))
+    answer_location = int(question.answer.unknown_loc[position])
+    start = int(question.answer._loc[answer_location])
+    end = start + int(question.answer.quota[answer_location])
+    groups = {}
+    for answer in answers:
+        value = int(answer[start:end].sum())
+        groups.setdefault(value, []).append(answer)
+    ordered = []
+    # fork_enum yields ascending values; solve_question's LIFO stack reverses them.
+    for child in reversed(list(solver.fork_enum(question))):
+        value = int(child.answer._v[answer_location])
+        matching = groups.pop(value, [])
+        if matching:
+            ordered.extend(_python_order(child, matching))
+    if groups:
+        raise RuntimeError('Lean answers do not fit the original Python fork tree')
+    return ordered
+
+
 def solve_question(question):
     """Exactly enumerate bounded column counts and expand class representatives."""
     if np.any(question.answer._v != -1) or np.any(question.bounds != 1):
@@ -78,6 +116,7 @@ def solve_question(question):
     if not any(mask == full_mask and b == int(question.quota) for mask, b in zip(masks, rhs)):
         masks.append(full_mask)
         rhs.append(int(question.quota))
+    answers = []
     for values in server().request(masks, rhs, caps):
         if len(values) != len(groups):
             raise RuntimeError('Lean row response has wrong dimensions')
@@ -89,7 +128,8 @@ def solve_question(question):
         # Fail closed on incorrect output; never quietly treat bridge failure as no rows.
         if not np.array_equal(question.A @ answer, question.b):
             raise RuntimeError('Lean row response violates input equations')
-        yield answer
+        answers.append(answer)
+    yield from _python_order(question, answers)
 
 
 def work(task):

@@ -1,5 +1,7 @@
 # Generic Lean row solver — measured on SRG(36,14,4,6)
 
+**Traversal correction:** The default Lean-backed adapter now preserves Python's exact candidate priority. The previous ascending-order long run was aborted after 103.04 hours with zero solutions. Updated tests verify ordered rows and serial search states; corrected row-generation and pipeline CPU speedups are about 3.6× and 3.2×. See [the correction and measurements](PYTHON_ORDER.md). Initial prototype figures below describe the earlier ascending-order implementation.
+
 **This backend helps the target problem's measured row-expansion workload. It is generic, not a conference-graph rule and not a theorem tailored to (36,14,4,6).** The previous ineffective restart is stopped, its daily reporter is disabled, and its six complete matrices were saved. The user subsequently authorized a [full restart using this backend](ACTIVE_ATTEMPT.md), with hourly measurements and daily reports.
 
 ## What is implemented

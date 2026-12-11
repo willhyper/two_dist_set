@@ -1,0 +1,13 @@
+{
+  "target_rows": 1000,
+  "candidates": 6074,
+  "exact_candidate_sequence": true,
+  "serial_nodes": 128,
+  "exact_serial_traversal": true,
+  "row_cpu_sec": {
+    "python": 84.078576,
+    "lean": 23.282401999999998
+  },
+  "row_cpu_speedup": 3.611250076345216,
+  "scope": "Finite regression checks, not a completed enumeration or a parallel scheduling identity guarantee."
+}

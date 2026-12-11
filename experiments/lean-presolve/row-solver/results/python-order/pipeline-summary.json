@@ -1,0 +1,88 @@
+{
+  "quest": [
+    36,
+    14,
+    4,
+    6
+  ],
+  "trials": [
+    {
+      "mode": "python",
+      "pipeline": true,
+      "inputs": 99,
+      "cpu_sec": 8.324646999999999,
+      "wall_sec": 8.325304125,
+      "candidates": 1114,
+      "trial": 1
+    },
+    {
+      "mode": "lean",
+      "pipeline": true,
+      "inputs": 99,
+      "cpu_sec": 2.6555829999999996,
+      "wall_sec": 2.657199125,
+      "candidates": 1114,
+      "trial": 1
+    },
+    {
+      "mode": "lean",
+      "pipeline": true,
+      "inputs": 99,
+      "cpu_sec": 2.599974,
+      "wall_sec": 2.601554708,
+      "candidates": 1114,
+      "trial": 2
+    },
+    {
+      "mode": "python",
+      "pipeline": true,
+      "inputs": 99,
+      "cpu_sec": 8.30189,
+      "wall_sec": 8.302354792,
+      "candidates": 1114,
+      "trial": 2
+    },
+    {
+      "mode": "python",
+      "pipeline": true,
+      "inputs": 99,
+      "cpu_sec": 8.217584,
+      "wall_sec": 8.218125084,
+      "candidates": 1114,
+      "trial": 3
+    },
+    {
+      "mode": "lean",
+      "pipeline": true,
+      "inputs": 99,
+      "cpu_sec": 2.5396259999999997,
+      "wall_sec": 2.541577833,
+      "candidates": 1114,
+      "trial": 3
+    }
+  ],
+  "summary": [
+    {
+      "mode": "python",
+      "trials": 3,
+      "inputs": 99,
+      "candidates": 1114,
+      "median_cpu_sec": 8.30189,
+      "median_wall_sec": 8.302354792
+    },
+    {
+      "mode": "lean",
+      "trials": 3,
+      "inputs": 99,
+      "candidates": 1114,
+      "median_cpu_sec": 2.599974,
+      "median_wall_sec": 2.601554708
+    }
+  ],
+  "exact_full_candidate_rows": true,
+  "exact_candidate_order": true,
+  "exact_spectral_and_canonical_results": true,
+  "cpu_includes_reaped_lean_child": true,
+  "search_completed": false,
+  "scope": "Matched independent partial-matrix expansions through row generation, spectral filtering and canonicalization; not a completed quest or 960-hour run."
+}

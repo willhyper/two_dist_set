@@ -1,4 +1,5 @@
 """Exact differential checks for the generic Lean next-row backend."""
+import argparse
 import itertools
 import json
 from pathlib import Path
@@ -17,6 +18,9 @@ QUESTS=[(4,2,0,2),(5,2,0,1),(9,4,1,2),(10,6,3,4),(13,6,2,3),
 
 
 def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output',type=Path,default=HERE/'results/python-order/validation.json')
+    args=parser.parse_args()
     result=dict(random_systems=1000,random_seed=7301,quests=[],target_prefixes=0)
     rng=random.Random(7301)
     server=lean_rows.Server()
@@ -39,6 +43,7 @@ def main():
     for quest in QUESTS:
         expected={canon.canonical_matrix(m).tobytes() for m in database.get_solutions(*quest)}
         modes=[]
+        baseline_sequence=None
         for mode in ['python','lean']:
             if mode=='lean':lean_rows.install()
             started=time.perf_counter()
@@ -48,6 +53,9 @@ def main():
                 if not PartialSRG(m).solved():raise ValueError('invalid graph')
             actual={canon.canonical_matrix(m).tobytes() for m in found}
             if actual!=expected or len(found)!=len(actual):raise ValueError(('graph set mismatch',quest,mode))
+            sequence=[m.tobytes() for m in found]
+            if baseline_sequence is None:baseline_sequence=sequence
+            elif sequence!=baseline_sequence:raise ValueError(('complete graph order mismatch',quest))
             modes.append(dict(mode=mode,solutions=len(found),exact=True,wall_sec=time.perf_counter()-started))
         result['quests'].append(dict(quest=quest,modes=modes))
         print('Exact full graph sets:',quest,len(expected),flush=True)
@@ -60,9 +68,9 @@ def main():
         for rows in range(2,len(m)):
             q=Question.from_matrix(m[:rows])
             # Exact equality of all next-row representatives, not just preservation of one known row.
-            py={a.tobytes() for a in solver.solve_question(q)}
+            py=[a.tobytes() for a in solver.solve_question(q)]
             q=Question.from_matrix(m[:rows])
-            lean={a.tobytes() for a in lean_rows.solve_question(q)}
+            lean=[a.tobytes() for a in lean_rows.solve_question(q)]
             if py!=lean:raise ValueError(('target prefix mismatch',rows))
             if m[rows,rows+1:].tobytes() not in lean:
                 raise ValueError(('known target continuation lost',rows))
@@ -76,8 +84,9 @@ def main():
         raise ValueError('parallel result mismatch')
     result['parallel_spawn_control']=dict(workers=2,solutions=len(found),exact=True,
         reported_worker_cpu_including_lean_sec=parallel.worker_cpu_seconds)
-    (HERE/'results').mkdir(exist_ok=True)
-    (HERE/'results/validation.json').write_text(json.dumps(result,indent=2)+'\n')
+    result['exact_candidate_and_serial_solution_order']=True
+    args.output.parent.mkdir(parents=True,exist_ok=True)
+    args.output.write_text(json.dumps(result,indent=2)+'\n')
     print('All checks passed; target prefixes:',result['target_prefixes'],flush=True)
 
 

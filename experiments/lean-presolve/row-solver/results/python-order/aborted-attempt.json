@@ -1,0 +1,695 @@
+{
+  "run_name": "problem_36_14_4_6_lean_rows_20261207_070336",
+  "reason": "Aborted at user request to restore original Python candidate priority.",
+  "exit": {
+    "state": "stopped by user; incomplete",
+    "exhausted": false,
+    "harvested": 0,
+    "elapsed_sec": 370933.0823459625,
+    "canonical_backend": "python",
+    "row_backend": "lean"
+  },
+  "final_hourly_state": {
+    "index": 104,
+    "elapsed_sec": 370935.6462798342,
+    "logged_elapsed_sec": 370931.6408979893,
+    "pending_by_rows": {
+      "2": 0,
+      "3": 3,
+      "4": 15,
+      "5": 54,
+      "6": 1685,
+      "7": 10962,
+      "8": 5291,
+      "9": 1945,
+      "10": 49,
+      "11": 0,
+      "12": 0
+    },
+    "total_pending": 20004,
+    "harvested": 0,
+    "explored": 133979289,
+    "rss_gib": null,
+    "state": "stopped by user; incomplete"
+  },
+  "final_dedup": {
+    "by_key_size": [
+      {
+        "key_bytes": 7,
+        "keys": 1,
+        "payload_bytes": 7,
+        "rows": 3,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 64
+      },
+      {
+        "key_bytes": 8,
+        "keys": 3,
+        "payload_bytes": 24,
+        "rows": 3,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 72
+      },
+      {
+        "key_bytes": 10,
+        "keys": 3,
+        "payload_bytes": 30,
+        "rows": 4,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 88
+      },
+      {
+        "key_bytes": 11,
+        "keys": 9,
+        "payload_bytes": 99,
+        "rows": 4,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 192
+      },
+      {
+        "key_bytes": 12,
+        "keys": 4,
+        "payload_bytes": 48,
+        "rows": 4,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 104
+      },
+      {
+        "key_bytes": 13,
+        "keys": 2,
+        "payload_bytes": 26,
+        "rows": 5,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 112
+      },
+      {
+        "key_bytes": 14,
+        "keys": 4,
+        "payload_bytes": 56,
+        "rows": 5,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 120
+      },
+      {
+        "key_bytes": 15,
+        "keys": 10,
+        "payload_bytes": 150,
+        "rows": 5,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 256
+      },
+      {
+        "key_bytes": 16,
+        "keys": 29,
+        "payload_bytes": 464,
+        "rows": 5,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 1088
+      },
+      {
+        "key_bytes": 17,
+        "keys": 17,
+        "payload_bytes": 289,
+        "rows": 5,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 576
+      },
+      {
+        "key_bytes": 19,
+        "keys": 1,
+        "payload_bytes": 19,
+        "rows": 5,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 160
+      },
+      {
+        "key_bytes": 17,
+        "keys": 8,
+        "payload_bytes": 136,
+        "rows": 6,
+        "shared_duplicate_hits": 1,
+        "table_bytes": 288
+      },
+      {
+        "key_bytes": 18,
+        "keys": 9,
+        "payload_bytes": 162,
+        "rows": 6,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 304
+      },
+      {
+        "key_bytes": 19,
+        "keys": 55,
+        "payload_bytes": 1045,
+        "rows": 6,
+        "shared_duplicate_hits": 4,
+        "table_bytes": 2560
+      },
+      {
+        "key_bytes": 20,
+        "keys": 342,
+        "payload_bytes": 6840,
+        "rows": 6,
+        "shared_duplicate_hits": 26,
+        "table_bytes": 21504
+      },
+      {
+        "key_bytes": 21,
+        "keys": 392,
+        "payload_bytes": 8232,
+        "rows": 6,
+        "shared_duplicate_hits": 15,
+        "table_bytes": 22528
+      },
+      {
+        "key_bytes": 22,
+        "keys": 365,
+        "payload_bytes": 8030,
+        "rows": 6,
+        "shared_duplicate_hits": 11,
+        "table_bytes": 23552
+      },
+      {
+        "key_bytes": 23,
+        "keys": 462,
+        "payload_bytes": 10626,
+        "rows": 6,
+        "shared_duplicate_hits": 9,
+        "table_bytes": 24576
+      },
+      {
+        "key_bytes": 24,
+        "keys": 62,
+        "payload_bytes": 1488,
+        "rows": 6,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 3200
+      },
+      {
+        "key_bytes": 25,
+        "keys": 17,
+        "payload_bytes": 425,
+        "rows": 6,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 832
+      },
+      {
+        "key_bytes": 26,
+        "keys": 4,
+        "payload_bytes": 104,
+        "rows": 6,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 216
+      },
+      {
+        "key_bytes": 21,
+        "keys": 1,
+        "payload_bytes": 21,
+        "rows": 7,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 176
+      },
+      {
+        "key_bytes": 22,
+        "keys": 18,
+        "payload_bytes": 396,
+        "rows": 7,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 736
+      },
+      {
+        "key_bytes": 23,
+        "keys": 49,
+        "payload_bytes": 1127,
+        "rows": 7,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 3072
+      },
+      {
+        "key_bytes": 24,
+        "keys": 148,
+        "payload_bytes": 3552,
+        "rows": 7,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 6400
+      },
+      {
+        "key_bytes": 25,
+        "keys": 427,
+        "payload_bytes": 10675,
+        "rows": 7,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 26624
+      },
+      {
+        "key_bytes": 26,
+        "keys": 862,
+        "payload_bytes": 22412,
+        "rows": 7,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 55296
+      },
+      {
+        "key_bytes": 27,
+        "keys": 1734,
+        "payload_bytes": 46818,
+        "rows": 7,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 114688
+      },
+      {
+        "key_bytes": 28,
+        "keys": 2874,
+        "payload_bytes": 80472,
+        "rows": 7,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 237568
+      },
+      {
+        "key_bytes": 29,
+        "keys": 5557,
+        "payload_bytes": 161153,
+        "rows": 7,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 491520
+      },
+      {
+        "key_bytes": 30,
+        "keys": 924,
+        "payload_bytes": 27720,
+        "rows": 7,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 63488
+      },
+      {
+        "key_bytes": 31,
+        "keys": 180,
+        "payload_bytes": 5580,
+        "rows": 7,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 16384
+      },
+      {
+        "key_bytes": 32,
+        "keys": 12,
+        "payload_bytes": 384,
+        "rows": 7,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 1056
+      },
+      {
+        "key_bytes": 25,
+        "keys": 3,
+        "payload_bytes": 75,
+        "rows": 8,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 208
+      },
+      {
+        "key_bytes": 26,
+        "keys": 6,
+        "payload_bytes": 156,
+        "rows": 8,
+        "shared_duplicate_hits": 2,
+        "table_bytes": 432
+      },
+      {
+        "key_bytes": 27,
+        "keys": 39,
+        "payload_bytes": 1053,
+        "rows": 8,
+        "shared_duplicate_hits": 11,
+        "table_bytes": 1792
+      },
+      {
+        "key_bytes": 28,
+        "keys": 394,
+        "payload_bytes": 11032,
+        "rows": 8,
+        "shared_duplicate_hits": 90,
+        "table_bytes": 29696
+      },
+      {
+        "key_bytes": 29,
+        "keys": 2729,
+        "payload_bytes": 79141,
+        "rows": 8,
+        "shared_duplicate_hits": 583,
+        "table_bytes": 122880
+      },
+      {
+        "key_bytes": 30,
+        "keys": 12785,
+        "payload_bytes": 383550,
+        "rows": 8,
+        "shared_duplicate_hits": 3068,
+        "table_bytes": 1015808
+      },
+      {
+        "key_bytes": 31,
+        "keys": 48648,
+        "payload_bytes": 1508088,
+        "rows": 8,
+        "shared_duplicate_hits": 10982,
+        "table_bytes": 4194304
+      },
+      {
+        "key_bytes": 32,
+        "keys": 124778,
+        "payload_bytes": 3992896,
+        "rows": 8,
+        "shared_duplicate_hits": 24489,
+        "table_bytes": 8650752
+      },
+      {
+        "key_bytes": 33,
+        "keys": 209375,
+        "payload_bytes": 6909375,
+        "rows": 8,
+        "shared_duplicate_hits": 34927,
+        "table_bytes": 17825792
+      },
+      {
+        "key_bytes": 34,
+        "keys": 205845,
+        "payload_bytes": 6998730,
+        "rows": 8,
+        "shared_duplicate_hits": 33610,
+        "table_bytes": 18350080
+      },
+      {
+        "key_bytes": 35,
+        "keys": 78417,
+        "payload_bytes": 2744595,
+        "rows": 8,
+        "shared_duplicate_hits": 12045,
+        "table_bytes": 4718592
+      },
+      {
+        "key_bytes": 30,
+        "keys": 1,
+        "payload_bytes": 30,
+        "rows": 9,
+        "shared_duplicate_hits": 1,
+        "table_bytes": 248
+      },
+      {
+        "key_bytes": 31,
+        "keys": 26,
+        "payload_bytes": 806,
+        "rows": 9,
+        "shared_duplicate_hits": 19,
+        "table_bytes": 2048
+      },
+      {
+        "key_bytes": 32,
+        "keys": 501,
+        "payload_bytes": 16032,
+        "rows": 9,
+        "shared_duplicate_hits": 484,
+        "table_bytes": 33792
+      },
+      {
+        "key_bytes": 33,
+        "keys": 6478,
+        "payload_bytes": 213774,
+        "rows": 9,
+        "shared_duplicate_hits": 7701,
+        "table_bytes": 557056
+      },
+      {
+        "key_bytes": 34,
+        "keys": 61823,
+        "payload_bytes": 2101982,
+        "rows": 9,
+        "shared_duplicate_hits": 77462,
+        "table_bytes": 4587520
+      },
+      {
+        "key_bytes": 35,
+        "keys": 485248,
+        "payload_bytes": 16983680,
+        "rows": 9,
+        "shared_duplicate_hits": 587960,
+        "table_bytes": 37748736
+      },
+      {
+        "key_bytes": 36,
+        "keys": 2732240,
+        "payload_bytes": 98360640,
+        "rows": 9,
+        "shared_duplicate_hits": 3137556,
+        "table_bytes": 155189248
+      },
+      {
+        "key_bytes": 38,
+        "keys": 10002476,
+        "payload_bytes": 380094088,
+        "rows": 9,
+        "shared_duplicate_hits": 11254120,
+        "table_bytes": 654311424
+      },
+      {
+        "key_bytes": 39,
+        "keys": 16149434,
+        "payload_bytes": 629827926,
+        "rows": 9,
+        "shared_duplicate_hits": 17726210,
+        "table_bytes": 1342177280
+      },
+      {
+        "key_bytes": 34,
+        "keys": 7,
+        "payload_bytes": 238,
+        "rows": 10,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 560
+      },
+      {
+        "key_bytes": 36,
+        "keys": 344,
+        "payload_bytes": 12384,
+        "rows": 10,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 37888
+      },
+      {
+        "key_bytes": 37,
+        "keys": 6269,
+        "payload_bytes": 231953,
+        "rows": 10,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 622592
+      },
+      {
+        "key_bytes": 38,
+        "keys": 116854,
+        "payload_bytes": 4440452,
+        "rows": 10,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 10223616
+      },
+      {
+        "key_bytes": 39,
+        "keys": 1713522,
+        "payload_bytes": 66827358,
+        "rows": 10,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 167772160
+      },
+      {
+        "key_bytes": 41,
+        "keys": 16642358,
+        "payload_bytes": 682336678,
+        "rows": 10,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 1409286144
+      },
+      {
+        "key_bytes": 42,
+        "keys": 75064609,
+        "payload_bytes": 3152713578,
+        "rows": 10,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 5771362304
+      },
+      {
+        "key_bytes": 41,
+        "keys": 63,
+        "payload_bytes": 2583,
+        "rows": 11,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 5376
+      },
+      {
+        "key_bytes": 42,
+        "keys": 6229,
+        "payload_bytes": 261618,
+        "rows": 11,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 704512
+      },
+      {
+        "key_bytes": 43,
+        "keys": 393324,
+        "payload_bytes": 16912932,
+        "rows": 11,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 46137344
+      },
+      {
+        "key_bytes": 45,
+        "keys": 9926272,
+        "payload_bytes": 446682240,
+        "rows": 11,
+        "shared_duplicate_hits": 4,
+        "table_bytes": 771751936
+      },
+      {
+        "key_bytes": 46,
+        "keys": 2,
+        "payload_bytes": 92,
+        "rows": 12,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 376
+      },
+      {
+        "key_bytes": 48,
+        "keys": 764,
+        "payload_bytes": 36672,
+        "rows": 12,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 100352
+      }
+    ],
+    "by_rows": {
+      "3": {
+        "candidates": 4,
+        "canonicalization_skips": 0,
+        "duplicate_hits": 0,
+        "keys": 4,
+        "local_duplicate_hits": 0,
+        "payload_bytes": 31,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 136
+      },
+      "4": {
+        "candidates": 25,
+        "canonicalization_skips": 0,
+        "duplicate_hits": 9,
+        "keys": 16,
+        "local_duplicate_hits": 9,
+        "payload_bytes": 177,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 384
+      },
+      "5": {
+        "candidates": 175,
+        "canonicalization_skips": 0,
+        "duplicate_hits": 112,
+        "keys": 63,
+        "local_duplicate_hits": 112,
+        "payload_bytes": 1004,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 2312
+      },
+      "6": {
+        "candidates": 2738,
+        "canonicalization_skips": 0,
+        "duplicate_hits": 1022,
+        "keys": 1716,
+        "local_duplicate_hits": 956,
+        "payload_bytes": 37088,
+        "shared_duplicate_hits": 66,
+        "table_bytes": 99560
+      },
+      "7": {
+        "candidates": 12870,
+        "canonicalization_skips": 0,
+        "duplicate_hits": 84,
+        "keys": 12786,
+        "local_duplicate_hits": 84,
+        "payload_bytes": 360310,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 1017008
+      },
+      "8": {
+        "candidates": 803366,
+        "canonicalization_skips": 0,
+        "duplicate_hits": 120347,
+        "keys": 683019,
+        "local_duplicate_hits": 540,
+        "payload_bytes": 22628691,
+        "shared_duplicate_hits": 119807,
+        "table_bytes": 54910336
+      },
+      "9": {
+        "candidates": 62277537,
+        "canonicalization_skips": 0,
+        "duplicate_hits": 32839310,
+        "keys": 29438227,
+        "local_duplicate_hits": 47797,
+        "payload_bytes": 1127598958,
+        "shared_duplicate_hits": 32791513,
+        "table_bytes": 2194607352
+      },
+      "10": {
+        "candidates": 93543964,
+        "canonicalization_skips": 0,
+        "duplicate_hits": 1,
+        "keys": 93543963,
+        "local_duplicate_hits": 1,
+        "payload_bytes": 3906562641,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 7359305264
+      },
+      "11": {
+        "candidates": 10325931,
+        "canonicalization_skips": 0,
+        "duplicate_hits": 43,
+        "keys": 10325888,
+        "local_duplicate_hits": 39,
+        "payload_bytes": 463859373,
+        "shared_duplicate_hits": 4,
+        "table_bytes": 818599168
+      },
+      "12": {
+        "candidates": 766,
+        "canonicalization_skips": 0,
+        "duplicate_hits": 0,
+        "keys": 766,
+        "local_duplicate_hits": 0,
+        "payload_bytes": 36764,
+        "shared_duplicate_hits": 0,
+        "table_bytes": 100728
+      }
+    },
+    "candidates": 166967376,
+    "canonicalization_skips": 0,
+    "duplicate_fraction": 0.19740939092197268,
+    "duplicate_hits": 32960928,
+    "elapsed_sec": 370931.6408979893,
+    "groups": 66,
+    "keys": 134006448,
+    "local_counts_complete": false,
+    "local_duplicate_hits": 49538,
+    "payload_bytes": 5521085037,
+    "shared_duplicate_hits": 32911390,
+    "state": "running",
+    "table_bytes": 10428642248
+  },
+  "first_triangle_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "reference_triangle_order": [
+    3,
+    2,
+    1,
+    0
+  ],
+  "reporting_disabled": true
+}
