@@ -1,0 +1,12 @@
+{
+  "run_name": "problem_36_14_4_6_lean_python_order_20261211_141346",
+  "checked_at": 1797027335.968645,
+  "graphs_checked": 6,
+  "distinct_graph_classes": 6,
+  "all_srg_equations_valid": true,
+  "canonical_set_matches_six_saved_reference_graphs": true,
+  "first_harvest_sec": 63.79304814338684,
+  "sixth_harvest_sec": 64.07611322402954,
+  "original_first_report_at_least_six_sec": 189,
+  "comparison_note": "Original progress reported a batch of ten at 189s after five at 184s; new matrix timestamps are individual durable harvests."
+}
