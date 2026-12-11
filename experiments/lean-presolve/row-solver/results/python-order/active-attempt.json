@@ -1,0 +1,36 @@
+{
+  "run_name": "problem_36_14_4_6_lean_python_order_20261211_141346",
+  "started_at": "2026-12-11T14:13:47.968624-08:00",
+  "solver_pid_at_launch": 21134,
+  "source_base_commit": "aa965287a3df2e48ae425bcbe929025444386351",
+  "row_backend": "lean",
+  "row_order": "python",
+  "root_triangle_order": [
+    3,
+    2,
+    1,
+    0
+  ],
+  "canonical_backend": "python",
+  "workers": 14,
+  "measurement_interval_sec": 3600,
+  "report_interval_sec": 86400,
+  "fresh_seed": true,
+  "time_limit_sec": null,
+  "solution_limit": null,
+  "expected_graphs": 180,
+  "baseline_comparison_hours": 960,
+  "baseline_90_reported_sec": 1159003,
+  "runtime_hashes": {
+    "run_observed_quest.py": "5ffe19b0f1f66d10649a6cd8bd8271bca081f90ee0968b1c7b4627963cf9e67d",
+    "compare_observed_runs.py": "6d69fa49fad2238631e40db287a452a60cae835684c61fea729ca51f0b120812",
+    "quest_monitor.py": "d5c55d9a3c9f9a5513f7075a93e14c3a45567570ed1200f9868f921a6e3c5f36",
+    "quest_report.py": "2e893114ea27341902464a48024e986dac5f570a5c2dc918992f1cfbe4539ed4",
+    "srg_presolve": "68e15c3649144ef9559e7449e21cf6f962518b046eeb24fe1b212b7fa5ad8118",
+    "row-solver/lean_rows.py": "43a6366c76b806c022f41092f3d78d666f58165feb1411ca21d3cb37d27acd25",
+    "row-solver/srg_rows": "7ed71cba4cc70f1ce68be5be77b0aa43437ae516267d58ee6648748212170323"
+  },
+  "source_snapshot_frozen": true,
+  "initial_state": "running",
+  "note": "Corrected Python-priority run. Launch record, not live status. Parallel scheduling can still change milestone times."
+}
